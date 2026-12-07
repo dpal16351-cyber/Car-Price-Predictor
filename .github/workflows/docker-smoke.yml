@@ -1,0 +1,26 @@
+name: Docker smoke test
+on: [push]
+
+permissions:
+  contents: read
+
+jobs:
+  docker:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Build the application image
+        run: docker build --tag car-price-predictor:smoke .
+      - name: Test the default and platform-assigned ports
+        run: |
+          docker run -d --name car-default -p 127.0.0.1:8000:8000 car-price-predictor:smoke
+          docker run -d --name car-platform --memory=512m -e PORT=10000 -p 127.0.0.1:10000:10000 car-price-predictor:smoke
+          bash scripts/smoke.sh http://127.0.0.1:8000
+          bash scripts/smoke.sh http://127.0.0.1:10000
+      - name: Show container logs on failure
+        if: failure()
+        run: |
+          for container in $(docker ps -aq); do docker logs "$container"; done

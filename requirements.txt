@@ -1,5 +1,6 @@
 fastapi==0.143.0
+pydantic==2.14.4
 uvicorn[standard]==0.54.0
 scikit-learn==1.8.0
 pandas==3.0.2
-joblib
+joblib==1.5.3

@@ -1,5 +1,7 @@
 """Notebook ka cleaning + training logic, script form me. Run: python train.py"""
 import json
+from pathlib import Path
+
 import joblib
 import pandas as pd
 from sklearn.compose import make_column_transformer
@@ -9,10 +11,11 @@ from sklearn.model_selection import train_test_split
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import OneHotEncoder
 
+BASE = Path(__file__).resolve().parent
 CAT_COLS = ["name", "company", "fuel_type"]
 
 
-def load_clean(path="quicker_car.csv") -> pd.DataFrame:
+def load_clean(path=BASE / "quicker_car.csv") -> pd.DataFrame:
     car = pd.read_csv(path)
     car = car[car["year"].astype(str).str.isnumeric()].copy()
     car["year"] = car["year"].astype(int)
@@ -43,7 +46,7 @@ def main():
     print(f"Test R2 (seed 42): {r2_score(y_te, pipe.predict(X_te)):.3f}")
 
     pipe.fit(X, y)  # final model poore data par
-    joblib.dump(pipe, "model.joblib")
+    joblib.dump(pipe, BASE / "model.joblib")
 
     # dropdown options for the API / UI
     meta = {
@@ -55,7 +58,8 @@ def main():
         "year_min": int(car["year"].min()),
         "year_max": int(car["year"].max()),
     }
-    json.dump(meta, open("meta.json", "w"), indent=2)
+    with (BASE / "meta.json").open("w", encoding="utf-8") as out:
+        json.dump(meta, out, indent=2)
     print(f"Saved model.joblib + meta.json ({len(car)} rows)")
 
 

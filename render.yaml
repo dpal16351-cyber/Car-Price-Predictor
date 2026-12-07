@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: dpal16351-car-price-predictor
+    runtime: docker
+    plan: free
+    branch: main
+    healthCheckPath: /health
