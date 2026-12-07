@@ -16,35 +16,61 @@
 </style>
 </head>
 <body>
-<div class="card">
+<form class="card" id="car-form">
   <h1>🚗 Car Price Predictor</h1>
-  <label>Company</label><select id="company"></select>
-  <label>Model</label><select id="name"></select>
-  <label>Year</label><input id="year" type="number" value="2018">
-  <label>KMs driven</label><input id="kms" type="number" value="40000">
-  <label>Fuel type</label><select id="fuel"></select>
-  <button onclick="predict()">Predict price</button>
-  <div id="out"></div>
+  <label for="company">Company</label><select id="company" required></select>
+  <label for="name">Model</label><select id="name" required></select>
+  <label for="year" id="year-label">Year</label><input id="year" type="number" required>
+  <label for="kms">KMs driven</label><input id="kms" type="number" min="0" value="40000" required>
+  <label for="fuel">Fuel type</label><select id="fuel" required></select>
+  <button type="submit" id="submit" disabled>Predict price</button>
+  <div id="out" role="status"></div>
   <p style="text-align:center"><a href="/docs">API docs</a></p>
-</div>
+</form>
 <script>
 let meta;
 const $ = id => document.getElementById(id);
-const fill = (el, arr) => el.innerHTML = arr.map(v => `<option>${v}</option>`).join("");
-fetch("/options").then(r => r.json()).then(m => {
-  meta = m; fill($("company"), m.companies); fill($("fuel"), m.fuel_types); setModels();
-});
+const fill = (el, arr) => el.replaceChildren(...arr.map(v => new Option(v, v)));
+async function loadOptions(){
+  try {
+    const response = await fetch("/options");
+    if (!response.ok) throw new Error();
+    meta = await response.json();
+    fill($("company"), meta.companies);
+    fill($("fuel"), meta.fuel_types);
+    setModels();
+    $("year").min = meta.year_min;
+    $("year").max = meta.year_max;
+    $("year").value = meta.year_max;
+    $("year-label").textContent = `Year (${meta.year_min}–${meta.year_max})`;
+    $("submit").disabled = false;
+  } catch {
+    $("out").textContent = "Car options could not be loaded. Refresh to try again.";
+  }
+}
+loadOptions();
 $("company").addEventListener("change", () => setModels());
 function setModels(){ fill($("name"), meta.models_by_company[$("company").value]); }
-async function predict(){
+$("car-form").addEventListener("submit", async (event) => {
+  event.preventDefault();
   $("out").textContent = "...";
-  const res = await fetch("/predict", {method:"POST", headers:{"Content-Type":"application/json"},
-    body: JSON.stringify({name:$("name").value, company:$("company").value,
-      year:+$("year").value, kms_driven:+$("kms").value, fuel_type:$("fuel").value})});
-  if(!res.ok){ $("out").textContent = "Error"; return; }
-  const d = await res.json();
-  $("out").textContent = "₹ " + d.predicted_price_inr.toLocaleString("en-IN");
-}
+  $("submit").disabled = true;
+  try {
+    const res = await fetch("/predict", {method:"POST", headers:{"Content-Type":"application/json"},
+      body: JSON.stringify({name:$("name").value, company:$("company").value,
+        year:+$("year").value, kms_driven:+$("kms").value, fuel_type:$("fuel").value})});
+    if (!res.ok) {
+      $("out").textContent = res.status === 422 ? "Check the car details and year." : "Prediction failed. Try again.";
+      return;
+    }
+    const d = await res.json();
+    $("out").textContent = "₹ " + d.predicted_price_inr.toLocaleString("en-IN");
+  } catch {
+    $("out").textContent = "Could not reach the service. Try again.";
+  } finally {
+    $("submit").disabled = false;
+  }
+});
 </script>
 </body>
 </html>
