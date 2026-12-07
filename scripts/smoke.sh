@@ -4,7 +4,7 @@ set -euo pipefail
 base=${1:?Pass the running service URL}
 base=${base%/}
 
-health=$(curl -fsS --retry 30 --retry-delay 2 --retry-connrefused --max-time 15 --retry-max-time 120 "$base/health")
+health=$(curl -fsS --retry 30 --retry-delay 2 --retry-all-errors --max-time 15 --retry-max-time 120 "$base/health")
 jq -e '.status == "ok"' <<< "$health" >/dev/null
 
 curl -fsS --max-time 15 "$base/options" | jq -e '
