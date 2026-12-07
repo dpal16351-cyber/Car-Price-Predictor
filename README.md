@@ -1,5 +1,11 @@
 # Car Price Predictor – FastAPI
 
+Estimate a used car’s price in Indian rupees from its make, model, year, kilometres driven, and fuel type. For example, the model estimates ₹3,85,133 for a 2019 Maruti Suzuki Swift with a petrol engine and 40,000 km on the odometer.
+
+The FastAPI app serves a scikit-learn linear regression model trained on 815 cleaned listings from `quicker_car.csv`, covering model years 1995–2019. The web form and `POST /predict` use the same model. The app runs in Docker on Render’s Free plan (0.1 CPU, 512 MB RAM).
+
+[Try the live demo](https://dpal16351-car-price-predictor.onrender.com/) · [Explore the Swagger API docs](https://dpal16351-car-price-predictor.onrender.com/docs)
+
 ## Local run
 
 From the repository root, use a Python 3.12 virtual environment.
