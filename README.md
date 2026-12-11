@@ -4,7 +4,7 @@ Estimate a used car’s price in Indian rupees from its make, model, year, kilom
 
 The FastAPI app serves a scikit-learn linear regression model trained on 815 cleaned listings from `quicker_car.csv`, covering model years 1995–2019. The web form and `POST /predict` use the same model. The app runs in Docker on Render’s Free plan (0.1 CPU, 512 MB RAM).
 
-[Try the live demo](https://dpal16351-car-price-predictor.onrender.com/) · [Explore the Swagger API docs](https://dpal16351-car-price-predictor.onrender.com/docs)
+**Live on Render** · [Web UI](https://dpal16351-car-price-predictor.onrender.com/) · [Swagger](https://dpal16351-car-price-predictor.onrender.com/docs)
 
 ## Local run
 
@@ -16,7 +16,7 @@ From the repository root, use a Python 3.12 virtual environment.
 
 Training reads `quicker_car.csv` and writes `model.joblib` and `meta.json` next to `main.py`. Run it once after setup and again whenever the training data or dependencies change. On Linux x86_64, add `-c constraints-linux-py312.txt` to the install command to reproduce the Docker package versions.
 
-Web UI: http://localhost:8000  |  Swagger: http://localhost:8000/docs
+After Uvicorn starts, open `http://localhost:8000/` for the web form or `http://localhost:8000/docs` for Swagger on the same computer.
 
 ## Docker
 
