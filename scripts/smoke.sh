@@ -24,7 +24,10 @@ jq -e --argjson car "$car" '
   and (.car_image.source_url | startswith("https://commons.wikimedia.org/wiki/File:"))' <<< "$response" >/dev/null
 photo=$(jq -r '.car_image.url' <<< "$response")
 media_type=$(curl -fsS --max-time 15 -o /dev/null --write-out '%{content_type}' "$base$photo")
-[[ "$media_type" == "image/webp" ]]
+if [[ "$media_type" != "image/webp" ]]; then
+  printf 'Expected image/webp for %s, received %s\n' "$photo" "$media_type" >&2
+  exit 1
+fi
 printf 'POST /predict returned INR %s\n' "$(jq -r '.predicted_price_inr' <<< "$response")"
 
 for invalid in '.year = 2030' '.company = "Honda"' '.kms_driven = -1'; do

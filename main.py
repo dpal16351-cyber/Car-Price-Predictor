@@ -1,5 +1,6 @@
 import json
 import logging
+import mimetypes
 from pathlib import Path
 from typing import Self
 
@@ -15,6 +16,8 @@ model = joblib.load(BASE / "model.joblib")
 meta = json.loads((BASE / "meta.json").read_text(encoding="utf-8"))
 
 app = FastAPI(title="Car Price Predictor", version="1.1.0")
+# Slim Docker images may lack the system MIME database for WebP.
+mimetypes.add_type("image/webp", ".webp")
 app.mount("/static", StaticFiles(directory=BASE / "static"), name="static")
 
 
