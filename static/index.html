@@ -103,11 +103,20 @@
       </div>
       <div role="status" aria-atomic="true">
         <div id="out" hidden>
-          <div>
-            <h3>Estimated resale price</h3>
-            <p id="summary"><span id="vehicle"></span><span id="specs"></span></p>
+          <div id="photo" hidden></div>
+          <div id="summary">
+            <h3 id="vehicle"></h3>
+            <p id="specs"></p>
           </div>
-          <strong id="price"></strong>
+          <div class="estimate">
+            <span>Estimated resale price</span>
+            <strong id="price"></strong>
+          </div>
+          <p id="photo-credit" hidden>
+            <span id="pictured"></span>
+            <a id="source" target="_blank" rel="noopener noreferrer"></a>
+            · <a id="license" target="_blank" rel="noopener noreferrer"></a>
+          </p>
         </div>
       </div>
       <noscript>Please enable JavaScript to load the car options and estimate your price.</noscript>
@@ -139,6 +148,7 @@
         <li>Tap <b>Predict price</b> to see the estimated resale value in rupees. Change any detail to try another estimate.</li>
       </ol>
       <p>The model uses historical listings. It doesn’t account for your car’s condition, location or current market prices. Use the result as a guide.</p>
+      <p>Photos show the model or a regional version. The year, trim and colour may differ. Select the photographer’s name to see the original on Wikimedia Commons.</p>
       <button class="primary">Got it</button>
     </form>
   </dialog>

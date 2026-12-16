@@ -18,7 +18,13 @@ curl -fsS --max-time 15 "$base/" | grep -F 'car-form' >/dev/null
 car='{"name":"Maruti Suzuki Swift","company":"Maruti","year":2019,"kms_driven":40000,"fuel_type":"Petrol"}'
 response=$(curl -fsS --max-time 15 --json "$car" "$base/predict")
 jq -e --argjson car "$car" '
-  .input == $car and (.predicted_price_inr | type == "number" and . >= 0)' <<< "$response" >/dev/null
+  .input == $car and (.predicted_price_inr | type == "number" and . >= 0)
+  and .car_image.url == "/static/cars/maruti-suzuki-swift.webp"
+  and (.car_image.author | length > 0)
+  and (.car_image.source_url | startswith("https://commons.wikimedia.org/wiki/File:"))' <<< "$response" >/dev/null
+photo=$(jq -r '.car_image.url' <<< "$response")
+media_type=$(curl -fsS --max-time 15 -o /dev/null --write-out '%{content_type}' "$base$photo")
+[[ "$media_type" == "image/webp" ]]
 printf 'POST /predict returned INR %s\n' "$(jq -r '.predicted_price_inr' <<< "$response")"
 
 for invalid in '.year = 2030' '.company = "Honda"' '.kms_driven = -1'; do

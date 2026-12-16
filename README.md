@@ -40,3 +40,11 @@ Open `http://localhost:10000/health`. For a Render Docker web service, use the r
     ```
 
 Successful predictions include `predicted_price_inr` (rounded rupees) and the submitted `input`. Unsupported company/model selections, fuel types, out-of-range years and negative mileage return HTTP 422.
+
+### Car photos
+
+`POST /predict` also returns `car_image`. Resolve its `url` against the API origin to fetch the WebP photo. For the Swift example, the path is [`/static/cars/maruti-suzuki-swift.webp`](https://dpal16351-car-price-predictor.onrender.com/static/cars/maruti-suzuki-swift.webp). The object includes `pictured`, `author`, `source_url`, `license` and `license_url`. If no image is available, `car_image` is `null` and the price still works.
+
+The [photo catalog](static/cars/catalog.json) matches exact listing names to representative photos. Related trims share an image. The pictured year, colour, trim or regional badge can differ. The web form labels the pictured vehicle and links to the source and license.
+
+Photos were sourced through the Wikimedia Commons API and converted to WebP. The Tata Venture image is a still from the credited video. Each image retains the terms of the license listed in the catalog. The app serves the images locally and fetches only the selected image after prediction. No image service key is required.

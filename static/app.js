@@ -25,7 +25,40 @@ function setBusy(message) {
 
 function clearResult() {
   byId("out").hidden = true;
+  byId("photo").hidden = true;
+  byId("photo").replaceChildren();
+  byId("photo-credit").hidden = true;
   byId("error").hidden = true;
+}
+
+function showPhoto(photo) {
+  if (!photo?.url) return;
+  const frame = byId("photo");
+  const image = new Image();
+  image.alt = `Reference photo of ${photo.pictured}`;
+  image.decoding = "async";
+  // Reserve room for the caption before scrolling to the result on small screens.
+  byId("pictured").textContent = `Pictured · ${photo.pictured}`;
+  byId("source").textContent = photo.author;
+  byId("source").href = photo.source_url;
+  byId("license").textContent = photo.license;
+  byId("license").href = photo.license_url || photo.source_url;
+  byId("photo-credit").hidden = false;
+  image.onload = () => {
+    // An earlier request can finish after reset or after another prediction.
+    if (image.parentNode !== frame) return;
+    frame.classList.remove("loading");
+  };
+  image.onerror = () => {
+    if (image.parentNode !== frame) return;
+    byId("photo-credit").hidden = true;
+    frame.hidden = true;
+    frame.replaceChildren();
+  };
+  frame.classList.add("loading");
+  frame.replaceChildren(image);
+  frame.hidden = false;
+  image.src = photo.url;
 }
 
 function showError(message, retry = false) {
@@ -138,12 +171,13 @@ form.addEventListener("submit", async (event) => {
       return;
     }
     if (!response.ok) throw new Error();
-    const { predicted_price_inr: price } = await response.json();
+    const { predicted_price_inr: price, car_image: photo } = await response.json();
     if (!Number.isFinite(price)) throw new Error();
     byId("price").textContent = rupees.format(price);
     byId("vehicle").textContent = `${car.year} ${car.name}`;
     byId("specs").textContent = `${distance.format(km)} km · ${car.fuel_type}`;
     byId("out").hidden = false;
+    showPhoto(photo);
   } catch {
     showError("Couldn’t get an estimate. Please try again.");
   } finally {

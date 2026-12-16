@@ -1,4 +1,5 @@
 import json
+import logging
 from pathlib import Path
 from typing import Self
 
@@ -13,8 +14,38 @@ BASE = Path(__file__).resolve().parent
 model = joblib.load(BASE / "model.joblib")
 meta = json.loads((BASE / "meta.json").read_text(encoding="utf-8"))
 
-app = FastAPI(title="Car Price Predictor", version="1.0.0")
+app = FastAPI(title="Car Price Predictor", version="1.1.0")
 app.mount("/static", StaticFiles(directory=BASE / "static"), name="static")
+
+
+class CarImage(BaseModel):
+    url: str = Field(description="Same-origin path to a representative model photo")
+    pictured: str = Field(description="Model shown. Year, trim, colour and market may differ.")
+    author: str
+    source_url: str
+    license: str
+    license_url: str | None
+
+
+def load_images() -> dict[str, CarImage]:
+    """Match the API's exact listing names. Never guess from the brand alone."""
+    directory = BASE / "static" / "cars"
+    try:
+        catalog = json.loads((directory / "catalog.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        logging.exception("Car photos unavailable. Serving price estimates without images.")
+        return {}
+
+    images = {}
+    for slug, entry in catalog.items():
+        if (directory / f"{slug}.webp").is_file():
+            photo = CarImage(url=f"/static/cars/{slug}.webp", **entry["photo"])
+            for name in entry["names"]:
+                images[name] = photo
+    return images
+
+
+car_images = load_images()
 
 
 class CarInput(BaseModel):
@@ -36,6 +67,12 @@ class CarInput(BaseModel):
         return self
 
 
+class Prediction(BaseModel):
+    predicted_price_inr: int
+    input: CarInput
+    car_image: CarImage | None
+
+
 @app.get("/", include_in_schema=False)
 def home():
     return FileResponse(BASE / "static" / "index.html")
@@ -52,9 +89,13 @@ def options():
 
 
 @app.post("/predict")
-def predict(car: CarInput):
+def predict(car: CarInput) -> Prediction:
     df = pd.DataFrame([car.model_dump()],
                       columns=["name", "company", "year", "kms_driven", "fuel_type"])
     price = float(model.predict(df)[0])
     price = max(price, 0.0)
-    return {"predicted_price_inr": round(price), "input": car.model_dump()}
+    return Prediction(
+        predicted_price_inr=round(price),
+        input=car,
+        car_image=car_images.get(car.name),
+    )

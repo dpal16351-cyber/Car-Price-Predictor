@@ -1,0 +1,1752 @@
+{
+  "audi-a3-cabriolet": {
+    "names": [
+      "Audi A3 Cabriolet"
+    ],
+    "photo": {
+      "pictured": "Audi A3 Cabriolet",
+      "author": "Robert Basic from Germany",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Audi_A3_Cabrio_2013_(11210233023).jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0"
+    }
+  },
+  "audi-a4": {
+    "names": [
+      "Audi A4 1.8",
+      "Audi A4 2.0"
+    ],
+    "photo": {
+      "pictured": "Audi A4",
+      "author": "OSX",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2009_Audi_A4_(8K_MY10)_2.0_TDI_sedan_(2015-07-09)_01.jpg",
+      "license": "Public domain",
+      "license_url": null
+    }
+  },
+  "audi-a6": {
+    "names": [
+      "Audi A6 2.0"
+    ],
+    "photo": {
+      "pictured": "Audi A6",
+      "author": "Vauxford",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2018_Audi_A6_TDi_Quattro_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "audi-a8": {
+    "names": [
+      "Audi A8"
+    ],
+    "photo": {
+      "pictured": "Audi A8",
+      "author": "Kevauto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2015_Audi_A8L_quattro_front_5.20.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "audi-q3": {
+    "names": [
+      "Audi Q3 2.0"
+    ],
+    "photo": {
+      "pictured": "Audi Q3",
+      "author": "M 93",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Audi_Q3_quattro_Sport_(Facelift)_%E2%80%93_Frontansicht,_3._Januar_2016,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+    }
+  },
+  "audi-q5": {
+    "names": [
+      "Audi Q5 2.0"
+    ],
+    "photo": {
+      "pictured": "Audi Q5",
+      "author": "Vauxford",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2014_Audi_Q5_SE_TDi_Quattro_Automatic_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "audi-q7": {
+    "names": [
+      "Audi Q7"
+    ],
+    "photo": {
+      "pictured": "Audi Q7",
+      "author": "LuvsMG481",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2018_Audi_Q7_3.0_TDI_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "bmw-3-series": {
+    "names": [
+      "BMW 3 Series"
+    ],
+    "photo": {
+      "pictured": "BMW 3 Series",
+      "author": "Vauxford",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2018_BMW_330e_M_Sport_Shadow_Edition_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "bmw-5-series": {
+    "names": [
+      "BMW 5 Series"
+    ],
+    "photo": {
+      "pictured": "BMW 5 Series",
+      "author": "M 93",
+      "source_url": "https://commons.wikimedia.org/wiki/File:BMW_550i_(F10)_%E2%80%93_Frontansicht_(2),_17._Juli_2011,_Mettmann.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+    }
+  },
+  "bmw-7-series": {
+    "names": [
+      "BMW 7 Series"
+    ],
+    "photo": {
+      "pictured": "BMW 7 Series",
+      "author": "M 93",
+      "source_url": "https://commons.wikimedia.org/wiki/File:BMW_730d_xDrive_(F01)_%E2%80%93_Frontansicht,_31._Dezember_2012,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+    }
+  },
+  "bmw-x1": {
+    "names": [
+      "BMW X1",
+      "BMW X1 sDrive20d",
+      "BMW X1 xDrive20d"
+    ],
+    "photo": {
+      "pictured": "BMW X1",
+      "author": "Vauxford",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2011_BMW_X1_xDrive20d_M_Sport_Automatic_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "chevrolet-beat": {
+    "names": [
+      "Chevrolet Beat",
+      "Chevrolet Beat Diesel",
+      "Chevrolet Beat LS",
+      "Chevrolet Beat LT",
+      "Chevrolet Beat PS"
+    ],
+    "photo": {
+      "pictured": "Chevrolet Beat",
+      "author": "dave_7",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chevrolet_Beat_(front).jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+    }
+  },
+  "chevrolet-cruze": {
+    "names": [
+      "Chevrolet Cruze LTZ"
+    ],
+    "photo": {
+      "pictured": "Chevrolet Cruze",
+      "author": "Vauxford",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2013_Chevrolet_Cruze_LTZ_Automatic_1.8_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "chevrolet-enjoy": {
+    "names": [
+      "Chevrolet Enjoy",
+      "Chevrolet Enjoy 1.4"
+    ],
+    "photo": {
+      "pictured": "Wuling Hongguang",
+      "author": "Navigator84",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wuling_Hongguang_China_2012-04-15.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "chevrolet-sail": {
+    "names": [
+      "Chevrolet Sail 1.2"
+    ],
+    "photo": {
+      "pictured": "Chevrolet Sail",
+      "author": "Kevauto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2012_Chevrolet_Sail_sedan_front_8.2.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "chevrolet-sail-uva": {
+    "names": [
+      "Chevrolet Sail UVA"
+    ],
+    "photo": {
+      "pictured": "Chevrolet Sail hatchback",
+      "author": "Navigator84",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chevrolet_Sail_China_2012-04-14.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "chevrolet-spark": {
+    "names": [
+      "Chevrolet Spark",
+      "Chevrolet Spark 1.0",
+      "Chevrolet Spark LS",
+      "Chevrolet Spark LT"
+    ],
+    "photo": {
+      "pictured": "Chevrolet Spark",
+      "author": "Kevauto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2007_SAIC-GM-Wuling_Chevrolet_Spark_(Lechi),_front_8.9.18.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "chevrolet-tavera": {
+    "names": [
+      "Chevrolet Tavera LS",
+      "Chevrolet Tavera Neo"
+    ],
+    "photo": {
+      "pictured": "Chevrolet Tavera",
+      "author": "Premnath Kudva",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2004IndiaTavera278_(cropped).jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  },
+  "datsun-go": {
+    "names": [
+      "Datsun GO T"
+    ],
+    "photo": {
+      "pictured": "Datsun GO",
+      "author": "Haysnawri10",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2015_Datsun_Go_Panca_T-Active_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "datsun-go-plus": {
+    "names": [
+      "Datsun Go Plus"
+    ],
+    "photo": {
+      "pictured": "Datsun Go+",
+      "author": "Andra Febrian",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2015_Datsun_Go%2B_Panca_T_Option_(Indonesia)_front_view.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "datsun-redi": {
+    "names": [
+      "Datsun Redi GO"
+    ],
+    "photo": {
+      "pictured": "Datsun redi-GO",
+      "author": "Agratsa",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Datsun_redi-Go_(front).png",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "fiat-linea": {
+    "names": [
+      "Fiat Linea Emotion"
+    ],
+    "photo": {
+      "pictured": "Fiat Linea",
+      "author": "order_242 from Chile",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fiat_Linea_1.4_TJet_Dynamic_2010_(16452173783)_(cropped).jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+    }
+  },
+  "fiat-petra": {
+    "names": [
+      "Fiat Petra ELX"
+    ],
+    "photo": {
+      "pictured": "Fiat Siena",
+      "author": "order_242 from Chile",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fiat_Siena_EX_1.3_Fire_2003_(16939109622).jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+    }
+  },
+  "fiat-punto": {
+    "names": [
+      "Fiat Punto Emotion"
+    ],
+    "photo": {
+      "pictured": "Fiat Punto",
+      "author": "Corvettec6r",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fiat_Punto_2012_5door_front.JPG",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    }
+  },
+  "force-motors": {
+    "names": [
+      "Force Motors Force",
+      "Force Motors One"
+    ],
+    "photo": {
+      "pictured": "Force One",
+      "author": "CarTrade.com",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Force_ONE.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "ford-ecosport": {
+    "names": [
+      "Ford EcoSport",
+      "Ford EcoSport Ambiente",
+      "Ford EcoSport Titanium",
+      "Ford EcoSport Trend"
+    ],
+    "photo": {
+      "pictured": "Ford EcoSport",
+      "author": "OSX",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2015_Ford_EcoSport_(BK)_Trend_wagon_(2015-07-03)_01.jpg",
+      "license": "Public domain",
+      "license_url": null
+    }
+  },
+  "ford-endeavor": {
+    "names": [
+      "Ford Endeavor 4x4"
+    ],
+    "photo": {
+      "pictured": "Ford Everest",
+      "author": "Andra Febrian",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2014_Ford_Everest_2.5_TDCi_4x2_(Indonesia)_front_view.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "ford-fiesta": {
+    "names": [
+      "Ford Fiesta",
+      "Ford Fiesta SXi"
+    ],
+    "photo": {
+      "pictured": "Ford Fiesta",
+      "author": "OnkelFordTaunus",
+      "source_url": "https://commons.wikimedia.org/wiki/File:FordFiestaSedanIndia.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "ford-figo": {
+    "names": [
+      "Ford Figo",
+      "Ford Figo Diesel",
+      "Ford Figo Duratorq",
+      "Ford Figo Petrol"
+    ],
+    "photo": {
+      "pictured": "Ford Figo",
+      "author": "OnkelFordTaunus",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ford_Figo_front.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "ford-fusion": {
+    "names": [
+      "Ford Fusion 1.4"
+    ],
+    "photo": {
+      "pictured": "Ford Fusion",
+      "author": "Rudolf Stricker",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ford_Fusion_front_20080222.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  },
+  "ford-ikon": {
+    "names": [
+      "Ford Ikon 1.3",
+      "Ford Ikon 1.6"
+    ],
+    "photo": {
+      "pictured": "Ford Ikon",
+      "author": "Bull-Doser",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ford-Ikon.jpg",
+      "license": "Public domain",
+      "license_url": null
+    }
+  },
+  "hindustan-motors-ambassador": {
+    "names": [
+      "Hindustan Motors Ambassador"
+    ],
+    "photo": {
+      "pictured": "Hindustan Motors Ambassador",
+      "author": "Ask27",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2013_Hindustan_Ambassador_Grand_in_showroom,_front_right.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "honda-accord": {
+    "names": [
+      "Honda Accord"
+    ],
+    "photo": {
+      "pictured": "Honda Accord",
+      "author": "Mohammed Hamad",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Honda_Accord_2006_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "honda-amaze": {
+    "names": [
+      "Honda Amaze",
+      "Honda Amaze 1.2",
+      "Honda Amaze 1.5"
+    ],
+    "photo": {
+      "pictured": "Honda Amaze",
+      "author": "Agratsa",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Honda_Amaze_2018_(front)_in_Uttar_Pradesh.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "honda-brio": {
+    "names": [
+      "Honda Brio",
+      "Honda Brio V",
+      "Honda Brio VX"
+    ],
+    "photo": {
+      "pictured": "Honda Brio",
+      "author": "Wilzz99",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Honda_Brio_S_1.3_-_Front_view_-_February_2_2014.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "honda-city": {
+    "names": [
+      "Honda City",
+      "Honda City 1.5",
+      "Honda City SV",
+      "Honda City VX",
+      "Honda City ZX"
+    ],
+    "photo": {
+      "pictured": "Honda City",
+      "author": "M 93",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Honda_City_1.5_i-VTEC_(VII,_Facelift)_%E2%80%93_f_21032025.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+    }
+  },
+  "honda-jazz": {
+    "names": [
+      "Honda Jazz S",
+      "Honda Jazz VX"
+    ],
+    "photo": {
+      "pictured": "Honda Jazz",
+      "author": "Vauxford",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2017_Honda_Jazz_EX_Navi_i-VTEC_CVT_1.3_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "honda-mobilio": {
+    "names": [
+      "Honda Mobilio",
+      "Honda Mobilio S"
+    ],
+    "photo": {
+      "pictured": "Honda Mobilio",
+      "author": "Andra Febrian",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2016_Honda_Mobilio_E_(Indonesia)_front_view.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "honda-wr": {
+    "names": [
+      "Honda WR V"
+    ],
+    "photo": {
+      "pictured": "Honda WR-V",
+      "author": "RL GNZLZ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Honda_WR-V_1.5_LX_2018.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+    }
+  },
+  "hyundai-accent": {
+    "names": [
+      "Hyundai Accent",
+      "Hyundai Accent Executive",
+      "Hyundai Accent GLE",
+      "Hyundai Accent GLX"
+    ],
+    "photo": {
+      "pictured": "Hyundai Accent",
+      "author": "Flyboy155",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hyundai_Accent_2005.JPG",
+      "license": "Public domain",
+      "license_url": null
+    }
+  },
+  "hyundai-creta": {
+    "names": [
+      "Hyundai Creta",
+      "Hyundai Creta 1.6"
+    ],
+    "photo": {
+      "pictured": "Hyundai Creta",
+      "author": "RL GNZLZ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hyundai_Creta_1.6_GLS_2019.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+    }
+  },
+  "hyundai-elantra": {
+    "names": [
+      "Hyundai Elantra 1.8",
+      "Hyundai Elantra SX"
+    ],
+    "photo": {
+      "pictured": "Hyundai Elantra",
+      "author": "Elise240SX",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2015_Hyundai_Elantra_Limited_Sedan_in_Sandy_Bronze,_front_right,_2024-10-12.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "hyundai-eon": {
+    "names": [
+      "Hyundai Eon",
+      "Hyundai Eon D",
+      "Hyundai Eon Era",
+      "Hyundai Eon Magna",
+      "Hyundai Eon Sportz"
+    ],
+    "photo": {
+      "pictured": "Hyundai Eon",
+      "author": "order_242 from Chile",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hyundai_Eos_GL_2014_(11954748753).jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+    }
+  },
+  "hyundai-getz": {
+    "names": [
+      "Hyundai Getz",
+      "Hyundai Getz GLE",
+      "Hyundai Getz Prime"
+    ],
+    "photo": {
+      "pictured": "Hyundai Getz",
+      "author": "Mick from Northamptonshire, England",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hyundai_Getz_-_Flickr_-_mick_-_Lumix.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0"
+    }
+  },
+  "hyundai-grand": {
+    "names": [
+      "Hyundai Grand i10"
+    ],
+    "photo": {
+      "pictured": "Hyundai Grand i10",
+      "author": "Autovietnam",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2020_Hyundai_Grand_i10_(BA)_front_view_(Vietnam;_facelift).png",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0"
+    }
+  },
+  "hyundai-i10": {
+    "names": [
+      "Hyundai i10",
+      "Hyundai i10 Era",
+      "Hyundai i10 Magna",
+      "Hyundai i10 Sportz"
+    ],
+    "photo": {
+      "pictured": "Hyundai i10",
+      "author": "Prateek Karandikar",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hyundai_i10_in_Indore.JPG",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "hyundai-i20": {
+    "names": [
+      "Hyundai Elite i20",
+      "Hyundai i20",
+      "Hyundai i20 Asta",
+      "Hyundai i20 Magna",
+      "Hyundai i20 Select",
+      "Hyundai i20 Sportz"
+    ],
+    "photo": {
+      "pictured": "Hyundai i20",
+      "author": "Vauxford",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2018_Hyundai_i20_SE_MPi_1.2_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "hyundai-i20-active": {
+    "names": [
+      "Hyundai i20 Active"
+    ],
+    "photo": {
+      "pictured": "Hyundai i20 Active",
+      "author": "Vauxford",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2017_Hyundai_i20_Active_T-GDi_1.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "hyundai-santro": {
+    "names": [
+      "Hyundai Santro",
+      "Hyundai Santro AE"
+    ],
+    "photo": {
+      "pictured": "Hyundai Santro",
+      "author": "Cars Planet",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2018_Hyundai_Santro_(India,_front_view).png",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0"
+    }
+  },
+  "hyundai-santro-xing": {
+    "names": [
+      "Hyundai Santro Xing"
+    ],
+    "photo": {
+      "pictured": "Hyundai Santro Xing",
+      "author": "Indian auto",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hyundai_Santro_Xing_2011.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    }
+  },
+  "hyundai-sonata": {
+    "names": [
+      "Hyundai Sonata Transform"
+    ],
+    "photo": {
+      "pictured": "Hyundai Sonata",
+      "author": "IFCAR",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2009_Hyundai_Sonata_Limited.jpg",
+      "license": "Public domain",
+      "license_url": null
+    }
+  },
+  "hyundai-verna": {
+    "names": [
+      "Hyundai Fluidic Verna",
+      "Hyundai Verna",
+      "Hyundai Verna 1.4",
+      "Hyundai Verna 1.6",
+      "Hyundai Verna Fluidic",
+      "Hyundai Verna Transform",
+      "Hyundai Verna VGT"
+    ],
+    "photo": {
+      "pictured": "Hyundai Verna",
+      "author": "Nitesh Gosalia",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hyundai_Verna_2019.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "hyundai-xcent": {
+    "names": [
+      "Hyundai Xcent Base",
+      "Hyundai Xcent SX"
+    ],
+    "photo": {
+      "pictured": "Hyundai Xcent",
+      "author": "Balajijagadesh",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hyundai_xcent_2014.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "jaguar-xe": {
+    "names": [
+      "Jaguar XE XE"
+    ],
+    "photo": {
+      "pictured": "Jaguar XE",
+      "author": "Vauxford",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2017_Jaguar_XE_Portfolio_Diesel_Automatic_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "jaguar-xf": {
+    "names": [
+      "Jaguar XF 2.2"
+    ],
+    "photo": {
+      "pictured": "Jaguar XF",
+      "author": "M 93",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jaguar_XF_2.2_D_(Facelift)_%E2%80%93_Frontansicht,_5._Oktober_2013,_M%C3%BCnster.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+    }
+  },
+  "jeep-wrangler": {
+    "names": [
+      "Jeep Wrangler Unlimited"
+    ],
+    "photo": {
+      "pictured": "Jeep Wrangler Unlimited",
+      "author": "CZmarlin — Christopher Ziemnowicz, releases all rights but a photo credit would be appreciated if this image is used anywhere other than Wikipedia. Please leave a note at Wikipedia here. Thank you!",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2012_Jeep_Wrangler_JK_Unlimited_Call_of_Duty_MW3_version_in_NC.jpg",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    }
+  },
+  "land-rover-freelander": {
+    "names": [
+      "Land Rover Freelander"
+    ],
+    "photo": {
+      "pictured": "Land Rover Freelander",
+      "author": "Vauxford",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2013_Land_Rover_Freelander_Dynamic_SD4_Automatic_2.2_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "mahindra-bolero": {
+    "names": [
+      "Mahindra Bolero DI",
+      "Mahindra Bolero Power",
+      "Mahindra Bolero SLE"
+    ],
+    "photo": {
+      "pictured": "Mahindra Bolero",
+      "author": "RaNK001",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mahindra_Bolero_ZLX.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "mahindra-jeep-cl550": {
+    "names": [
+      "Mahindra Jeep CL550"
+    ],
+    "photo": {
+      "pictured": "Mahindra Jeep CL550",
+      "author": "Praveenp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mahindra_CL_550_MDI_@_Changanasseri.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "mahindra-jeep-mm": {
+    "names": [
+      "Mahindra Jeep MM"
+    ],
+    "photo": {
+      "pictured": "Mahindra MM550",
+      "author": "Öhlfass",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mahindra.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  },
+  "mahindra-kuv100": {
+    "names": [
+      "Mahindra KUV100",
+      "Mahindra KUV100 K8"
+    ],
+    "photo": {
+      "pictured": "Mahindra KUV100",
+      "author": "RL GNZLZ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mahindra_KUV100_1.2_K4_Plus_2019.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+    }
+  },
+  "mahindra-logan": {
+    "names": [
+      "Mahindra Logan",
+      "Mahindra Logan Diesel"
+    ],
+    "photo": {
+      "pictured": "Mahindra Renault Logan",
+      "author": "Hari Prasad Nadig, cropped by Mr.choppers",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mahindra_Renault_Logan_taxi.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+    }
+  },
+  "mahindra-quanto": {
+    "names": [
+      "Mahindra Quanto C4",
+      "Mahindra Quanto C8"
+    ],
+    "photo": {
+      "pictured": "Mahindra Quanto",
+      "author": "CarTrade.com",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mahindra_Quanto_image.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "mahindra-scorpio": {
+    "names": [
+      "Mahindra Scorpio",
+      "Mahindra Scorpio 2.6",
+      "Mahindra Scorpio LX",
+      "Mahindra Scorpio S10",
+      "Mahindra Scorpio S4",
+      "Mahindra Scorpio SLE",
+      "Mahindra Scorpio SLX",
+      "Mahindra Scorpio VLX",
+      "Mahindra Scorpio Vlx",
+      "Mahindra Scorpio W"
+    ],
+    "photo": {
+      "pictured": "Mahindra Scorpio",
+      "author": "User:Two hundred percent.",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mahindra_Scorpio_(first_generation)_(front),_Kuala_Lumpur.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "mahindra-thar": {
+    "names": [
+      "Mahindra Thar CRDe"
+    ],
+    "photo": {
+      "pictured": "Mahindra Thar",
+      "author": "Riley from Christchurch, New Zealand",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mahindra_Thar_CRDi_(16183560860).jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0"
+    }
+  },
+  "mahindra-tuv300": {
+    "names": [
+      "Mahindra TUV300 T4",
+      "Mahindra TUV300 T8"
+    ],
+    "photo": {
+      "pictured": "Mahindra TUV300",
+      "author": "SnapMeUp",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mahindra_TUV_300_Chennai_2016_(2).JPG",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "mahindra-xuv500": {
+    "names": [
+      "Mahindra XUV500",
+      "Mahindra XUV500 W10",
+      "Mahindra XUV500 W6",
+      "Mahindra XUV500 W8"
+    ],
+    "photo": {
+      "pictured": "Mahindra XUV500",
+      "author": "order_242 from Chile",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mahindra_XUV_500_2014_(13611614885).jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+    }
+  },
+  "mahindra-xylo": {
+    "names": [
+      "Mahindra Xylo D2",
+      "Mahindra Xylo E4",
+      "Mahindra Xylo E8"
+    ],
+    "photo": {
+      "pictured": "Mahindra Xylo",
+      "author": "User:MikeSense80",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mahindra_Xylo.png",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0"
+    }
+  },
+  "maruti-suzuki-800": {
+    "names": [
+      "Maruti Suzuki 800",
+      "Maruti Suzuki Maruti"
+    ],
+    "photo": {
+      "pictured": "Maruti Suzuki 800",
+      "author": "MartinHansV",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MHV_Maruti_Suzuki_800_01.jpg",
+      "license": "Public domain",
+      "license_url": null
+    }
+  },
+  "maruti-suzuki-a": {
+    "names": [
+      "Maruti Suzuki A"
+    ],
+    "photo": {
+      "pictured": "Maruti Suzuki A-Star",
+      "author": "Everyone Sinks Starco",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Maruti_Suzuki_A-Star_VXi_(31329527624).jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+    }
+  },
+  "maruti-suzuki-alto": {
+    "names": [
+      "Maruti Suzuki Alto"
+    ],
+    "photo": {
+      "pictured": "Maruti Suzuki Alto",
+      "author": "Biswarup Ganguly",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Maruti_Suzuki_-_Alto_800_LXi.JPG",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0"
+    }
+  },
+  "maruti-suzuki-baleno": {
+    "names": [
+      "Maruti Suzuki Baleno"
+    ],
+    "photo": {
+      "pictured": "Suzuki Baleno",
+      "author": "Vauxford",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2017_Suzuki_Baleno_SZ3_Dualjet_1.2_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "maruti-suzuki-celerio": {
+    "names": [
+      "Maruti Suzuki Celerio"
+    ],
+    "photo": {
+      "pictured": "Suzuki Celerio",
+      "author": "M 93",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Suzuki_Celerio_1.0_Club_%E2%80%93_Frontansicht,_26._Juli_2015,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+    }
+  },
+  "maruti-suzuki-ciaz": {
+    "names": [
+      "Maruti Suzuki Ciaz"
+    ],
+    "photo": {
+      "pictured": "Suzuki Ciaz",
+      "author": "RL GNZLZ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Suzuki_Ciaz_1.4_GL_2016_1_(Chile).jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+    }
+  },
+  "maruti-suzuki-dzire": {
+    "names": [
+      "Maruti Suzuki Dzire"
+    ],
+    "photo": {
+      "pictured": "Maruti Suzuki Dzire",
+      "author": "Biswarup Ganguly",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Maruti_Suzuki_Dzire_VXi_VVT_(front).JPG",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0"
+    }
+  },
+  "maruti-suzuki-eeco": {
+    "names": [
+      "Maruti Suzuki Eeco"
+    ],
+    "photo": {
+      "pictured": "Maruti Suzuki Eeco",
+      "author": "Bams siblings",
+      "source_url": "https://commons.wikimedia.org/wiki/File:White_Maruti_Eeco_01.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0"
+    }
+  },
+  "maruti-suzuki-ertiga": {
+    "names": [
+      "Maruti Suzuki Ertiga"
+    ],
+    "photo": {
+      "pictured": "Suzuki Ertiga",
+      "author": "Alex Neman",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2019_Suzuki_Ertiga_GL_(front),_Central_Surabaya_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "maruti-suzuki-esteem": {
+    "names": [
+      "Maruti Suzuki Esteem"
+    ],
+    "photo": {
+      "pictured": "Maruti Suzuki Esteem",
+      "author": "User:Satish Madiwale",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Maruti_Esteem_VXi.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "maruti-suzuki-estilo": {
+    "names": [
+      "Maruti Suzuki Estilo"
+    ],
+    "photo": {
+      "pictured": "Maruti Suzuki Zen Estilo",
+      "author": "Mellisa Anthony Jones at en.wikipedia",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Maruti_Suzuki_Zen_Estilo.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "maruti-suzuki-omni": {
+    "names": [
+      "Maruti Suzuki Omni"
+    ],
+    "photo": {
+      "pictured": "Maruti Suzuki Omni",
+      "author": "vm2827",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Maruti_Omni.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+    }
+  },
+  "maruti-suzuki-ritz": {
+    "names": [
+      "Maruti Suzuki Ritz"
+    ],
+    "photo": {
+      "pictured": "Maruti Suzuki Ritz",
+      "author": "Superbmust",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Maruti_Ritz.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "maruti-suzuki-s": {
+    "names": [
+      "Maruti Suzuki S"
+    ],
+    "photo": {
+      "pictured": "Suzuki SX4 S-Cross",
+      "author": "Andra Febrian",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2017_Suzuki_SX4_S-Cross_(Indonesia)_front_view.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "maruti-suzuki-stingray": {
+    "names": [
+      "Maruti Suzuki Stingray"
+    ],
+    "photo": {
+      "pictured": "Maruti Suzuki Wagon R Stingray",
+      "author": "Andra Febrian",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2013_Maruti_Suzuki_Wagon_R_Stingray_VXi_front_view.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "maruti-suzuki-swift": {
+    "names": [
+      "Maruti Suzuki Swift"
+    ],
+    "photo": {
+      "pictured": "Suzuki Swift",
+      "author": "Vauxford",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2018_Suzuki_Swift_SZ5_Boosterjet_SHVS_1.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "maruti-suzuki-sx4": {
+    "names": [
+      "Maruti Suzuki SX4"
+    ],
+    "photo": {
+      "pictured": "Suzuki SX4",
+      "author": "order_242 from Chile",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Suzuki_SX4_1.6_GLX_Sport_Sedan_2008.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+    }
+  },
+  "maruti-suzuki-versa": {
+    "names": [
+      "Maruti Suzuki Versa"
+    ],
+    "photo": {
+      "pictured": "Suzuki Every Landy",
+      "author": "Tokumeigakarinoaoshima",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Suzuki_EVERY_Landy_XC_(LA-DA32W)_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "maruti-suzuki-vitara": {
+    "names": [
+      "Maruti Suzuki Vitara"
+    ],
+    "photo": {
+      "pictured": "Suzuki Vitara Brezza",
+      "author": "Ravinder car teach",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2021_Suzuki_Vitara_Brezza_VXI_01.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0"
+    }
+  },
+  "maruti-suzuki-wagon": {
+    "names": [
+      "Maruti Suzuki Wagon"
+    ],
+    "photo": {
+      "pictured": "Maruti Suzuki Wagon R",
+      "author": "Biswarup Ganguly",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Maruti_Suzuki_-_WagonR_LXi_(front).JPG",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0"
+    }
+  },
+  "maruti-suzuki-zen": {
+    "names": [
+      "Maruti Suzuki Zen"
+    ],
+    "photo": {
+      "pictured": "Maruti Zen",
+      "author": "Premnath Kudva",
+      "source_url": "https://commons.wikimedia.org/wiki/File:1993_Maruti_Zen_001.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "mercedes-benz-a": {
+    "names": [
+      "Mercedes Benz A"
+    ],
+    "photo": {
+      "pictured": "Mercedes-Benz A-Class",
+      "author": "M 93",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_A_180_Urban_(W_176)_%E2%80%93_Frontansicht,_30._November_2014,_Ratingen.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+    }
+  },
+  "mercedes-benz-b": {
+    "names": [
+      "Mercedes Benz B"
+    ],
+    "photo": {
+      "pictured": "Mercedes-Benz B-Class",
+      "author": "Vauxford",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2018_Mercedes-Benz_B220d_Exclusive_Edition_2.1_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "mercedes-benz-c": {
+    "names": [
+      "Mercedes Benz C"
+    ],
+    "photo": {
+      "pictured": "Mercedes-Benz C-Class",
+      "author": "Vauxford",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2010_Mercedes-Benz_C180_BlueEfficiency_Elegance_CGi_Automatic_1.8_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "mercedes-benz-gla": {
+    "names": [
+      "Mercedes Benz GLA"
+    ],
+    "photo": {
+      "pictured": "Mercedes-Benz GLA",
+      "author": "Vauxford",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2015_Mercedes-Benz_GLA_200_AMG_Line_CDi_4MATIC_2.1_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "mini-cooper-s": {
+    "names": [
+      "Mini Cooper S"
+    ],
+    "photo": {
+      "pictured": "Mini Cooper S",
+      "author": "Damian B Oh",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MINI_F56_Hatch_Cooper_S_Chili_Red_(3).jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "mitsubishi-lancer": {
+    "names": [
+      "Mitsubishi Lancer 1.8"
+    ],
+    "photo": {
+      "pictured": "Mitsubishi Lancer",
+      "author": "Rudolf Stricker",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Lancer_front_20071220.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  },
+  "mitsubishi-pajero": {
+    "names": [
+      "Mitsubishi Pajero Sport"
+    ],
+    "photo": {
+      "pictured": "Mitsubishi Montero Sport",
+      "author": "RL GNZLZ from Chile",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Montero_Sport_G2_2014.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+    }
+  },
+  "nissan-micra": {
+    "names": [
+      "Nissan Micra XL",
+      "Nissan Micra XV"
+    ],
+    "photo": {
+      "pictured": "Nissan Micra",
+      "author": "Elise240SX",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2015_Nissan_Micra_SR_in_Brilliant_Silver,_front_right,_2024-10-11.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "nissan-sunny": {
+    "names": [
+      "Nissan Sunny",
+      "Nissan Sunny XL"
+    ],
+    "photo": {
+      "pictured": "Nissan Sunny",
+      "author": "EurovisionNim",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nissan_Sunny_XL_sedan,_front_view.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "nissan-terrano": {
+    "names": [
+      "Nissan Terrano XL"
+    ],
+    "photo": {
+      "pictured": "Nissan Terrano",
+      "author": "Petr Magera",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nissan_Terrano_-_41275503422_(cropped).jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+    }
+  },
+  "nissan-x": {
+    "names": [
+      "Nissan X Trail"
+    ],
+    "photo": {
+      "pictured": "Nissan X-Trail",
+      "author": "Vauxford",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2017_Nissan_X-Trail_Tekna_Dig-T_facelift_1.6_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "renault-duster": {
+    "names": [
+      "Renault Duster",
+      "Renault Duster 110",
+      "Renault Duster 110PS",
+      "Renault Duster 85",
+      "Renault Duster 85PS",
+      "Renault Duster RxL"
+    ],
+    "photo": {
+      "pictured": "Renault Duster",
+      "author": "The Drivers Hub",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2020_Renault_Duster_RXZ_1.3_Turbo_CVT_(India)_front_view.png",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0"
+    }
+  },
+  "renault-kwid": {
+    "names": [
+      "Renault Kwid",
+      "Renault Kwid 1.0",
+      "Renault Kwid RXT"
+    ],
+    "photo": {
+      "pictured": "Renault Kwid",
+      "author": "NaBUru38",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Renault_Kwid_2017_in_Montevideo_(front).jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "renault-lodgy": {
+    "names": [
+      "Renault Lodgy 85"
+    ],
+    "photo": {
+      "pictured": "Dacia Lodgy",
+      "author": "Robrob42",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dacia_Lodgy,_Schaffen_Diest_Fly-Drive_2013.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "renault-scala": {
+    "names": [
+      "Renault Scala RxL"
+    ],
+    "photo": {
+      "pictured": "Renault Scala",
+      "author": "Prateek Dubey",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Renault_Scala_India_(front_view)_02_(cropped).jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0"
+    }
+  },
+  "skoda-fabia": {
+    "names": [
+      "Skoda Fabia",
+      "Skoda Fabia 1.2L",
+      "Skoda Fabia Classic"
+    ],
+    "photo": {
+      "pictured": "Skoda Fabia",
+      "author": "Vauxford",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2013_Skoda_Fabia_VRS_S-A_1.4_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "skoda-laura": {
+    "names": [
+      "Skoda Laura"
+    ],
+    "photo": {
+      "pictured": "Škoda Octavia II",
+      "author": "Rudolf Stricker",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Skoda_Octavia_front_20071007.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  },
+  "skoda-octavia": {
+    "names": [
+      "Skoda Octavia Classic"
+    ],
+    "photo": {
+      "pictured": "Skoda Octavia",
+      "author": "Vauxford",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2018_Skoda_Octavia_SE_TDi_S-A_1.6_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "skoda-rapid": {
+    "names": [
+      "Skoda Rapid Elegance"
+    ],
+    "photo": {
+      "pictured": "Skoda Rapid",
+      "author": "Dairokkan9",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Skoda_Rapid_Ind_front_20230602.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "skoda-superb": {
+    "names": [
+      "Skoda Superb 1.8"
+    ],
+    "photo": {
+      "pictured": "Skoda Superb",
+      "author": "EurovisionNim",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Skoda_Superb_162TSI,_2018_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "skoda-yeti": {
+    "names": [
+      "Skoda Yeti Ambition"
+    ],
+    "photo": {
+      "pictured": "Skoda Yeti",
+      "author": "Vauxford",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2011_Skoda_Yeti_S_TSi_1.2_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "tata-aria": {
+    "names": [
+      "Tata Aria Pleasure"
+    ],
+    "photo": {
+      "pictured": "Tata Aria",
+      "author": "Corvettec6r",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2012_Tata_Aria_2.2_Dicor_4x4_II.JPG",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    }
+  },
+  "tata-bolt": {
+    "names": [
+      "Tata Bolt XM"
+    ],
+    "photo": {
+      "pictured": "Tata Bolt",
+      "author": "Norbert Aepli, Switzerland",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2014-03-04_Geneva_Motor_Show_1413.JPG",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0"
+    }
+  },
+  "tata-indica": {
+    "names": [
+      "Tata Indica",
+      "Tata Indica V2",
+      "Tata Indica eV2"
+    ],
+    "photo": {
+      "pictured": "Tata Indica",
+      "author": "Corvettec6r",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2009_Tata_Indica_V2_white.jpg",
+      "license": "Public domain",
+      "license_url": null
+    }
+  },
+  "tata-indigo": {
+    "names": [
+      "Tata Indigo CS",
+      "Tata Indigo LS",
+      "Tata Indigo LX",
+      "Tata Indigo eCS"
+    ],
+    "photo": {
+      "pictured": "Tata Indigo",
+      "author": "Eugen Wisemann",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tata_Indigo.jpg",
+      "license": "Public domain",
+      "license_url": null
+    }
+  },
+  "tata-indigo-marina": {
+    "names": [
+      "Tata Indigo Marina"
+    ],
+    "photo": {
+      "pictured": "Tata Indigo Marina",
+      "author": "Michge",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tata_Indigo_SW_Facelift_front_-_PSM_2009.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "tata-manza": {
+    "names": [
+      "Tata Manza",
+      "Tata Manza Aqua",
+      "Tata Manza Aura",
+      "Tata Manza ELAN"
+    ],
+    "photo": {
+      "pictured": "Tata Manza",
+      "author": "Ominae",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tata_Manza_LHD_in_QC_front.JPG",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "tata-nano": {
+    "names": [
+      "Tata Nano",
+      "Tata Nano Cx",
+      "Tata Nano GenX",
+      "Tata Nano LX",
+      "Tata Nano Lx"
+    ],
+    "photo": {
+      "pictured": "Tata Nano",
+      "author": "Alexander Gounder",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tata_Nano_-_GenX_01.JPG",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    }
+  },
+  "tata-sumo": {
+    "names": [
+      "Tata Sumo Gold",
+      "Tata Sumo Victa"
+    ],
+    "photo": {
+      "pictured": "Tata Sumo Victa",
+      "author": "shankar s. from Dubai, united arab emirates",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tata_Sumo_Victa_Turbo_DI.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0"
+    }
+  },
+  "tata-sumo-grande": {
+    "names": [
+      "Tata Sumo Grande"
+    ],
+    "photo": {
+      "pictured": "Tata Sumo Grande",
+      "author": "User:Deepak",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Picture6sumo.jpg",
+      "license": "Public domain",
+      "license_url": null
+    }
+  },
+  "tata-tiago": {
+    "names": [
+      "Tata Tiago Revotorq",
+      "Tata Tiago Revotron"
+    ],
+    "photo": {
+      "pictured": "Tata Tiago",
+      "author": "Dairokkan9",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2022_Tata_Tiago_XZA%2B_front_20230512.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "tata-tigor": {
+    "names": [
+      "Tata Tigor Revotron"
+    ],
+    "photo": {
+      "pictured": "Tata Tigor",
+      "author": "Prabhat114",
+      "source_url": "https://commons.wikimedia.org/wiki/File:TATA_Tigor_at_Shillong_Peak_View_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "tata-venture": {
+    "names": [
+      "Tata Venture EX"
+    ],
+    "photo": {
+      "pictured": "Tata Venture",
+      "author": "Anmol.2k4 (video still)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tata_Venture.ogv",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "tata-vista": {
+    "names": [
+      "Tata Vista Quadrajet"
+    ],
+    "photo": {
+      "pictured": "Tata Indica Vista",
+      "author": "Corvettec6r",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tata_Indica_Vista.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "tata-zest": {
+    "names": [
+      "Tata Zest Quadrajet",
+      "Tata Zest XE",
+      "Tata Zest XM"
+    ],
+    "photo": {
+      "pictured": "Tata Zest",
+      "author": "Clément Bucco-Lechat",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Salon_de_l%27auto_de_Gen%C3%A8ve_2014_-_20140305_-_Tata_Zest.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "toyota-corolla": {
+    "names": [
+      "Toyota Corolla",
+      "Toyota Corolla H2"
+    ],
+    "photo": {
+      "pictured": "Toyota Corolla",
+      "author": "Vauxford",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2003_Toyota_Corolla_D-4D_Diesel_Colln_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "toyota-corolla-altis": {
+    "names": [
+      "Toyota Corolla Altis"
+    ],
+    "photo": {
+      "pictured": "Toyota Corolla Altis",
+      "author": "EurovisionNim",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Toyota_Corolla_Altis_sedan,_front_view.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "toyota-etios": {
+    "names": [
+      "Toyota Etios",
+      "Toyota Etios G",
+      "Toyota Etios GD"
+    ],
+    "photo": {
+      "pictured": "Toyota Etios",
+      "author": "RL GNZLZ",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Toyota_Etios_1.5_XLS_Sedan_2019.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+    }
+  },
+  "toyota-etios-liva": {
+    "names": [
+      "Toyota Etios Liva"
+    ],
+    "photo": {
+      "pictured": "Toyota Etios Valco",
+      "author": "Andra Febrian",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2013_Toyota_Etios_Valco_E_(Indonesia)_front_view.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "toyota-fortuner": {
+    "names": [
+      "Toyota Fortuner",
+      "Toyota Fortuner 3.0"
+    ],
+    "photo": {
+      "pictured": "Toyota Fortuner",
+      "author": "User:Two hundred percent.",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Toyota_Fortuner_(first_generation)_(front),_Serdang.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "toyota-innova": {
+    "names": [
+      "Toyota Innova 2.0",
+      "Toyota Innova 2.5"
+    ],
+    "photo": {
+      "pictured": "Toyota Innova",
+      "author": "オーバードライブ83",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2014_Toyota_Kijang_Innova_2.0_G_TGN40R_(190316).jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "toyota-qualis": {
+    "names": [
+      "Toyota Qualis"
+    ],
+    "photo": {
+      "pictured": "Toyota Qualis",
+      "author": "Klaus Nahr from Germany",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Toyota_Qualis.jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+    }
+  },
+  "volkswagen-jetta": {
+    "names": [
+      "Volkswagen Jetta Comfortline",
+      "Volkswagen Jetta Highline"
+    ],
+    "photo": {
+      "pictured": "Volkswagen Jetta",
+      "author": "Elise240SX",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2013_Volkswagen_Jetta_GLI_Autobahn_in_Deep_Black_Metallic,_Front_Right,_12-25-2021.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "volkswagen-passat": {
+    "names": [
+      "Volkswagen Passat Diesel"
+    ],
+    "photo": {
+      "pictured": "Volkswagen Passat",
+      "author": "Vauxford",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2010_Volkswagen_Passat_Highline_TDi_140_2.0_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "volkswagen-polo": {
+    "names": [
+      "Volkswagen Polo",
+      "Volkswagen Polo Comfortline",
+      "Volkswagen Polo Highline",
+      "Volkswagen Polo Highline1.2L",
+      "Volkswagen Polo Trendline"
+    ],
+    "photo": {
+      "pictured": "Volkswagen Polo",
+      "author": "Vauxford",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2011_Volkswagen_Polo_S_60_1.2_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  "volkswagen-vento": {
+    "names": [
+      "Volkswagen Vento Comfortline",
+      "Volkswagen Vento Highline",
+      "Volkswagen Vento Konekt"
+    ],
+    "photo": {
+      "pictured": "Volkswagen Vento",
+      "author": "Rameshng",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vento_at_Volkswagen_India_Private_Limited_Pune_Office-plant_1343.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  "volvo-s80": {
+    "names": [
+      "Volvo S80 Summum"
+    ],
+    "photo": {
+      "pictured": "Volvo S80",
+      "author": "M 93",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Volvo_S80_D5_Momentum_(II,_Facelift)_%E2%80%93_Frontansicht,_26._Oktober_2012,_D%C3%BCsseldorf.jpg",
+      "license": "CC BY-SA 3.0 de",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+    }
+  }
+}

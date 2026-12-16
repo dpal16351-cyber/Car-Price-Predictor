@@ -51,7 +51,7 @@ svg {
 .wrap { width: min(84%, 1184px); margin-inline: auto; }
 
 header { background: white; }
-.bar, .form-heading, footer, #out { display: flex; justify-content: space-between; align-items: center; }
+.bar, .form-heading, footer { display: flex; justify-content: space-between; align-items: center; }
 .bar { min-height: 76px; }
 .brand { gap: 11px; font-size: 1.36rem; font-weight: 810; letter-spacing: -.05em; }
 nav { display: flex; align-items: center; gap: 30px; font-weight: 640; font-size: .92rem; }
@@ -187,11 +187,48 @@ select:focus, #kms:focus, #fuel input:focus-visible + span {
 .primary:enabled:active { background: #b73c08; }
 
 #out, #error { margin-top: 24px; border-radius: 14px; scroll-margin-block: 24px; }
-#out { padding: 22px 26px; gap: 18px; background: #fff4ec; color: #522712; }
-h3 { font-size: 1.16rem; letter-spacing: -.025em; }
-#summary { margin-top: 5px; font-size: .95rem; color: #72503f; }
-#specs::before { content: " · "; }
-#price { color: #bc4108; font-size: 2rem; letter-spacing: -.04em; white-space: nowrap; }
+#out {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  padding: 16px 26px 16px 16px;
+  column-gap: clamp(16px, 2vw, 30px);
+  background: #fff4ec;
+  border: 1px solid #ffe2cb;
+  color: #522712;
+}
+#photo {
+  grid-area: 1 / 1 / 3 / 2;
+  width: clamp(184px, 19vw, 270px);
+  height: clamp(132px, 13vw, 174px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#photo img { min-width: 0; max-width: 100%; max-height: 100%; border-radius: 10px; display: block; }
+#photo.loading { border-radius: 10px; background: #f5e7db; }
+#photo.loading img, #photo.loading ~ #photo-credit { visibility: hidden; }
+#summary { grid-area: 1 / 2; align-self: end; }
+#vehicle { font-size: 1.24rem; line-height: 1.25; letter-spacing: -.03em; }
+#specs { margin-top: 5px; font-size: .96rem; color: #72503f; }
+.estimate { grid-area: 1 / 3 / 3 / 4; text-align: right; }
+.estimate span { color: #72503f; font-weight: 600; font-size: .94rem; }
+#price { display: block; color: #bc4108; font-size: clamp(1.8rem, 2.65vw, 2.45rem); letter-spacing: -.045em; }
+#photo-credit {
+  grid-area: 2 / 2;
+  align-self: start;
+  margin-top: 14px;
+  font-size: .79rem;
+  color: #755648;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+#pictured { display: block; }
+#photo-credit a { display: inline; text-decoration: underline; text-underline-offset: 2px; }
+#photo-credit a:hover { color: #a03304; }
+#out:has(#photo[hidden]) { grid-template-columns: 1fr auto; padding: 20px 24px; }
+#photo[hidden] + #summary { grid-area: 1 / 1; align-self: center; }
+#photo[hidden] ~ .estimate { grid-area: 1 / 2; }
 #error { background: #fff0ed; color: #9c2916; padding: 18px; }
 #retry { margin-left: 5px; font-weight: 700; text-decoration: underline; }
 footer { color: var(--muted); font-size: .865rem; padding: 23px 4px 30px; gap: 16px; }
@@ -277,10 +314,14 @@ dialog p { font-size: .92rem; color: var(--muted); line-height: 1.55; margin: 20
   label, legend { margin-bottom: 7px; }
   .primary { min-height: 53px; }
   #submit { margin-top: 4px; }
-  #out { flex-direction: column; text-align: center; gap: 10px; padding: 18px 12px; }
-  #summary { font-size: .88rem; line-height: 1.5; }
-  #specs { display: block; }
-  #specs::before { content: none; }
+  #out { display: flex; flex-direction: column; text-align: center; gap: 12px; padding: 14px; }
+  #photo { width: 100%; height: clamp(130px, 44vw, 190px); }
+  #summary, #photo-credit { align-self: center; }
+  #vehicle { font-size: 1.1rem; }
+  #specs, .estimate span { font-size: .9rem; }
+  .estimate { text-align: center; }
+  #price { font-size: 2rem; }
+  #photo-credit { margin: 0; }
   footer { flex-direction: column; padding: 21px 0 28px; font-size: .81rem; }
   footer p { text-align: center; }
   footer p svg { display: none; }
